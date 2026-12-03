@@ -41,7 +41,7 @@ export const links = {
   // >>> PLACEHOLDER: paste your LinkedIn profile URL between the quotes. <<<
   // Example: 'https://www.linkedin.com/in/your-handle'
   // While this is empty, the LinkedIn button stays hidden on the live site.
-  linkedin: 'https://www.linkedin.com/in/guggilla-bharadwaz-naga-venkata-ramana-9113a5369/',
+  linkedin: 'https://www.linkedin.com/in/bharadwaz-g-9113a5369/',
 };
 
 // Put the PDF at client/public/Bharadwaz_Resume.pdf
